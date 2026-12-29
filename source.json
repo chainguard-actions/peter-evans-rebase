@@ -1,6 +1,16 @@
 {
   "owner": "peter-evans",
   "repo": "rebase",
-  "version": "",
-  "url": "https://github.com/peter-evans/rebase"
+  "version": "v4.1.2",
+  "commit_sha": "fc1a4df16a02511e873008a0d685d149942af704",
+  "url": "https://github.com/peter-evans/rebase",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/peter-evans/rebase/v4.1.2/sha256-2d990f4c32db10d84c505be7a2fafaf3ec25c9fdb21171e6e1cb7365ad2506e6.tar.gz",
+    "sha256": "2d990f4c32db10d84c505be7a2fafaf3ec25c9fdb21171e6e1cb7365ad2506e6",
+    "size_bytes": 406567
+  }
 }
